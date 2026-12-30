@@ -1,0 +1,120 @@
+.logo {
+  width: 18%;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--orange);
+}
+
+.logo p {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.logo-mark {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.features {
+  display: flex;
+  width: 27%;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.features a,
+.features .current-page {
+  padding: 10px 12px;
+}
+
+.features .current-page {
+  color: var(--dark);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.features a:hover {
+  background: var(--dark);
+  color: var(--cream);
+}
+
+.acc {
+  display: flex;
+  width: 45%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search-link {
+  display: flex;
+  width: 55%;
+  align-items: center;
+  gap: 6px;
+}
+
+.search-link input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  color: var(--dark);
+  font: inherit;
+}
+
+.search-link button {
+  padding: 10px 12px;
+}
+
+.log {
+  padding: 10px 14px;
+  color: var(--dark);
+}
+
+.reg {
+  padding: 10px 14px;
+  background: var(--orange);
+  color: var(--dark);
+}
+
+@media (max-width: 760px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 12px;
+  }
+
+  .logo,
+  .features {
+    width: auto;
+  }
+
+  .features {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .features a,
+  .features .current-page {
+    padding: 8px;
+  }
+
+  .acc {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .search-link {
+    width: auto;
+    flex: 1;
+  }
+
+  .log,
+  .reg {
+    padding: 8px;
+  }
+}

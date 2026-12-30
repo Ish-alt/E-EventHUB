@@ -1,0 +1,115 @@
+.create-page {
+  max-width: 760px;
+  padding: 28px 0;
+}
+
+.create-heading {
+  margin-bottom: 24px;
+}
+
+.create-kicker {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.create-heading h1 {
+  margin: 8px 0;
+  font-size: 28px;
+}
+
+.create-heading > p:last-child {
+  color: var(--muted);
+}
+
+.create-card {
+  padding: 24px;
+  border: 1px solid var(--border-dark);
+  background: var(--white);
+}
+
+.create-card h2 {
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+
+.create-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-card label {
+  padding-top: 6px;
+  font-weight: 600;
+}
+
+.create-card label span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.create-card input,
+.create-card textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--dark);
+  font: inherit;
+}
+
+.create-card textarea {
+  resize: vertical;
+}
+
+.create-card input:focus,
+.create-card textarea:focus {
+  border-color: var(--orange);
+  outline: 2px solid var(--focus-ring);
+}
+
+.create-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.create-field-row > div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-card form button {
+  margin-top: 12px;
+  padding: 14px 16px;
+  background: var(--orange);
+  color: var(--white);
+}
+
+.create-card form .cancel-create {
+  margin-top: 0;
+  background: var(--dark);
+}
+
+.create-message {
+  display: block;
+  margin-top: 12px;
+  color: var(--success);
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .create-page {
+    padding: 20px 0;
+  }
+
+  .create-field-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}

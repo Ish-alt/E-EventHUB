@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | E-Event Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/general.css">
+  <link rel="stylesheet" href="/CSS/account.css">
+</head>
+
+<body data-start="login">
+  <a class="home-button" href="Landing.html">Home</a>
+
+  <main class="account-page">
+    <header class="account-heading">
+      <p class="account-kicker">WELCOME BACK</p>
+      <h1>Log in to E-Event Hub</h1>
+      <p>Sign in to manage events saved in this browser. Demo accounts are not secure authentication.</p>
+    </header>
+
+    <section class="account-card">
+      <p class="account-kicker">ALREADY A MEMBER?</p>
+      <h2 id="login-title">Log in</h2>
+      <p class="account-description">Use the account you created in this browser.</p>
+      <div id="login-panel">
+        <form id="login-form">
+          <label for="login-email">Email address</label>
+          <input id="login-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+
+          <button type="submit">Log in</button>
+        </form>
+        <output class="form-message" id="login-message" form="login-form"></output>
+        <p class="account-switch">New to E-Event Hub? <button type="button" class="account-switch-button" data-show="signup">Create an account</button></p>
+      </div>
+
+      <div id="signup-panel" hidden>
+        <p class="account-kicker">GET STARTED</p>
+        <h2>Create an account</h2>
+        <p class="account-description">Use the demo account you registered in this browser.</p>
+        <form id="signup-form">
+          <label for="signup-name">Full name</label>
+          <input id="signup-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="signup-password">Create password</label>
+          <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+
+          <button type="submit">Create account</button>
+        </form>
+        <p class="account-switch">Already have an account? <button type="button" class="account-switch-button" data-show="login">Log in</button></p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/JS/auth.js"></script>
+</body>
+
+</html>

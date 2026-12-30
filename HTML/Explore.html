@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore events | E-Event Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/general.css">
+  <link rel="stylesheet" href="/CSS/nav.css">
+  <link rel="stylesheet" href="/CSS/explore.css">
+</head>
+
+<body class="explore-page">
+  <nav>
+    <div class="logo">
+      <a href="Landing.html"><p>E-Event Hub</p></a>
+    </div>
+    <div class="features">
+      <span class="current-page"><span class="visually-hidden">Current page: </span>Explore</span>
+      <a href="Login.html?next=create">Create</a>
+      <a href="Landing.html">Home</a>
+    </div>
+    <div class="acc">
+      <form class="search-link" role="search">
+        <label class="visually-hidden" for="event-search">Search events</label>
+        <input id="event-search" type="search" placeholder="Search events">
+      </form>
+      <a href="Login.html" class="log">Log in</a>
+      <a href="Signup.html" class="reg">Sign up</a>
+    </div>
+  </nav>
+
+  <header class="heading">
+    <div class="heading-content">
+      <p class="heading-kicker">FIND YOUR NEXT EXPERIENCE</p>
+      <h1>Events</h1>
+    </div>
+  </header>
+
+  <main class="event-container">
+    <section class="event-results">
+      <div class="results-toolbar">
+        <div>
+          <h2 id="results-title">Explore what is on</h2>
+          <p class="results-copy">Find your next favorite thing.</p>
+        </div>
+      </div>
+      <div class="event-list"></div>
+      <p class="empty-message" id="empty-message" hidden>No events match this search yet.</p>
+    </section>
+  </main>
+  <script type="module" src="/JS/explore.js"></script>
+</body>
+
+</html>

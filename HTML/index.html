@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your events | E-Event Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/general.css">
+  <link rel="stylesheet" href="/CSS/index.css">
+  <link rel="stylesheet" href="/CSS/create.css">
+</head>
+
+<body class="dashboard-page">
+  <nav class="app-sidebar">
+    <a class="app-logo" href="index.html" title="E-Event Hub events">
+      <span class="visually-hidden">All events</span>E
+    </a>
+    <button class="sidebar-button" id="show-create" type="button" title="Create an event">
+      <span class="visually-hidden">Create an event</span>
+      <span>+</span>
+    </button>
+    <button class="sidebar-button" id="show-saved" type="button" title="Saved events">
+      <span class="visually-hidden">Saved events</span>
+      <span>&#9825;</span>
+    </button>
+    <button class="sidebar-button sidebar-logout" id="log-out" type="button" title="Log out">
+      <span class="visually-hidden">Log out</span>
+      <span>&#10140;</span>
+    </button>
+  </nav>
+
+  <main class="app-main">
+    <header class="app-header">
+      <form class="event-search" role="search">
+        <label class="visually-hidden" for="event-search">Search events</label>
+        <span>&#9906;</span>
+        <input id="event-search" type="search" placeholder="Search events">
+      </form>
+    </header>
+
+    <section class="event-results" id="event-results">
+      <div class="results-toolbar">
+        <h1 id="results-title">Explore events</h1>
+        <p id="results-copy">Find something happening near you.</p>
+      </div>
+      <div class="event-list"></div>
+      <p class="empty-message" id="empty-message" hidden>No events match this search yet.</p>
+    </section>
+
+    <section class="create-page" id="create-panel" hidden>
+      <header class="create-heading">
+        <p class="create-kicker">BRING PEOPLE TOGETHER</p>
+        <h1>Create an event</h1>
+        <p>Add your event to the list. It will be saved in this browser.</p>
+      </header>
+
+      <section class="create-card">
+        <h2>Event details</h2>
+        <form id="event-form">
+          <label for="event-name">Event name</label>
+          <input id="event-name" name="name" type="text" maxlength="100" required>
+
+          <div class="create-field-row">
+            <div>
+              <label for="event-date">Date</label>
+              <input id="event-date" name="date" type="date" required>
+            </div>
+            <div>
+              <label for="event-time">Start time</label>
+              <input id="event-time" name="time" type="time" required>
+            </div>
+          </div>
+
+          <label for="event-location">Location</label>
+          <input id="event-location" name="location" type="text" maxlength="120" required>
+
+          <label for="event-fee">Entrance fee</label>
+          <input id="event-fee" name="fee" type="text" maxlength="40" value="Free" required>
+
+          <label for="event-description">Description</label>
+          <textarea id="event-description" name="description" rows="5" maxlength="1000" required></textarea>
+
+          <label for="event-image">Image URL <span>(optional)</span></label>
+          <input id="event-image" name="image" type="url" placeholder="https://example.com/event.jpg">
+
+          <button type="submit">Publish event</button>
+          <button class="cancel-create" id="cancel-create" type="button">Cancel</button>
+        </form>
+        <output class="create-message" id="create-message" form="event-form"></output>
+      </section>
+    </section>
+  </main>
+
+  <script type="module" src="/JS/index.js"></script>
+</body>
+
+</html>

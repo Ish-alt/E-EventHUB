@@ -1,0 +1,146 @@
+.home-button {
+  position: absolute;
+  z-index: 1;
+  top: 20px;
+  left: 24px;
+  display: inline-block;
+  padding: 12px 18px;
+  background: var(--dark);
+  color: var(--cream);
+  transition: background-color 0.2s;
+}
+
+.home-button:hover {
+  background: var(--orange);
+}
+
+.account-page {
+  min-height: 100vh;
+  padding: 120px 24px 64px;
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.account-heading {
+  max-width: 680px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.account-kicker {
+  color: var(--orange);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.account-heading h1 {
+  margin: 10px 0;
+  font-size: 52px;
+}
+
+.account-heading > p:last-child,
+.account-description {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.account-card {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid var(--border-dark);
+  background: var(--white);
+  box-shadow: 0 20px 50px var(--shadow-card);
+}
+
+.account-card h2 {
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.account-description {
+  margin-bottom: 24px;
+}
+
+.account-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.account-card form label {
+  padding-top: 6px;
+  color: var(--dark);
+  font-size: 16px;
+}
+
+.account-card form input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--dark);
+  font: inherit;
+}
+
+.account-card form input:focus {
+  border-color: var(--orange);
+  outline: 2px solid var(--focus-ring);
+}
+
+.account-card form button {
+  margin-top: 12px;
+  padding: 15px 16px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 16px;
+}
+
+.form-message {
+  display: block;
+  min-height: 24px;
+  margin-top: 14px;
+  color: var(--error);
+  line-height: 1.5;
+}
+
+.form-message:empty {
+  display: none;
+}
+
+.account-switch {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.account-switch a {
+  color: var(--dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.account-switch-button {
+  padding: 0;
+  background: transparent;
+  color: var(--dark);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .account-page {
+    padding-top: 112px;
+  }
+
+  .account-heading h1 {
+    font-size: 40px;
+  }
+
+  .account-card {
+    padding: 24px;
+  }
+}

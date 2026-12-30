@@ -71,7 +71,7 @@ if (!isAuthenticated()) {
   document.querySelector("#cancel-create").addEventListener("click", () => showView("all"));
   document.querySelector("#log-out").addEventListener("click", () => {
     signOut();
-    location.replace("Landing.html");
+    location.replace("index.html");
   });
 
   initializeCreateForm((event) => {

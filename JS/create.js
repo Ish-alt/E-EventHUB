@@ -1,3 +1,3 @@
 import { isAuthenticated } from "./auth-state.js";
 
-location.replace(isAuthenticated() ? "index.html#create" : "Login.html?next=create");
+location.replace(isAuthenticated() ? "home.html#create" : "Login.html?next=create");

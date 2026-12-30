@@ -20,7 +20,7 @@ function showForm(name) {
 
 function openDashboard() {
   const next = new URLSearchParams(location.search).get("next");
-  location.replace(next === "create" ? "index.html#create" : "index.html");
+  location.replace(next === "create" ? "home.html#create" : "home.html");
 }
 
 function finishLogin(email) {

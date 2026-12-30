@@ -84,8 +84,14 @@
           <label for="event-description">Description</label>
           <textarea id="event-description" name="description" rows="5" maxlength="1000" required></textarea>
 
-          <label for="event-image">Image URL <span>(optional)</span></label>
-          <input id="event-image" name="image" type="url" placeholder="https://example.com/event.jpg">
+          <label for="event-image">Event image <span>(optional)</span></label>
+          <div class="create-image-field">
+            <input id="event-image" name="image" type="file" accept="image/*">
+            <img id="event-image-preview" class="create-image-preview" alt="Preview of selected event image" hidden>
+            <button id="event-image-remove" class="create-image-remove" type="button" hidden>Remove image</button>
+          </div>
+          <label for="event-image-url">Or paste an image URL</label>
+          <input id="event-image-url" name="image-url" type="url" placeholder="https://example.com/event.jpg">
 
           <button type="submit">Publish event</button>
           <button class="cancel-create" id="cancel-create" type="button">Cancel</button>
